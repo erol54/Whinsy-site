@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://whinsy.com.tr/</loc></url>
+  <url><loc>https://whinsy.com.tr/vynsy</loc><xhtml:link rel="alternate" hreflang="tr" href="https://whinsy.com.tr/vynsy"/><xhtml:link rel="alternate" hreflang="en" href="https://whinsy.com.tr/en/vynsy"/></url>
+  <url><loc>https://whinsy.com.tr/en/vynsy</loc><xhtml:link rel="alternate" hreflang="tr" href="https://whinsy.com.tr/vynsy"/><xhtml:link rel="alternate" hreflang="en" href="https://whinsy.com.tr/en/vynsy"/></url>
+  <url><loc>https://whinsy.com.tr/hakkimda</loc></url>
+  <url><loc>https://whinsy.com.tr/gizlilik</loc></url>
+  <url><loc>https://whinsy.com.tr/kullanim-kosullari</loc></url>
+</urlset>

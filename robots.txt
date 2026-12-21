@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whinsy.com.tr/sitemap.xml
